@@ -1,0 +1,150 @@
+/* General Settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fb;
+    color: #263445;
+    margin: 0;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(135deg, #142d4e, #2463a5);
+    padding: 18px 0;
+}
+
+/* Header */
+header h1 {
+    color: #173b63;
+    font-weight: bold;
+    font-size: 36px;
+}
+
+header p {
+    color: #718096;
+    font-size: 16px;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Section Titles */
+.card h4,
+.mercy-section h3 {
+    color: #173b63;
+    font-weight: bold;
+}
+
+/* Inputs */
+.form-control {
+    border: 1px solid #dce3ed;
+    border-radius: 9px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #2463a5;
+    box-shadow: 0 0 0 3px rgba(36, 99, 165, 0.12);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 9px;
+    padding: 11px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #2463a5;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #173b63;
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #116b40;
+    transform: translateY(-2px);
+}
+
+/* Students Table */
+.table {
+    vertical-align: middle;
+    text-align: center;
+}
+
+.table thead {
+    background-color: #173b63;
+    color: white;
+}
+
+.table th {
+    background-color: #173b63;
+    color: white;
+    padding: 14px;
+}
+
+.table td {
+    padding: 13px;
+}
+
+/* Mercy Committee */
+.mercy-section {
+    background: linear-gradient(135deg, #e3f2fd, #d8e9f8);
+    border-radius: 16px;
+}
+
+.mercy-section p {
+    color: #52677e;
+}
+
+/* Error Messages */
+.alert {
+    border-radius: 10px;
+}
+
+/* Final Report */
+#reportBox {
+    overflow-x: auto;
+}
+
+/* Footer */
+footer {
+    color: #8795a5;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .card {
+        padding: 18px !important;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
